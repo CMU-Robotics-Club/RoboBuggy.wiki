@@ -7,7 +7,7 @@ Surface
 * GPS
 * IMU (Inertial Measurement Unit (9DOF Razor from Sparkfun))
 
-**Connections to Arduino Mega (DriveBrakes
+**Connections to Arduino Mega (DriveBrakes)**
 * Brakes
 * Servo
 * Radio Controller
