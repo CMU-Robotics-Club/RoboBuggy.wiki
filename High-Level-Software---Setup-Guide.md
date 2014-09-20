@@ -4,7 +4,9 @@ Note that you should do everything in 64-bit. If it doesn't work, talk to @msebe
 
 Eclipse: http://www.eclipse.org/luna/
 
-Pro-tips: Installing it in C:\Program Files(
+Pro-tips: Copy the extracted folder into C:\Program Files\Eclipse, in order to make it look like a normal program. 
+
+JDK: Install the JDK, ;atest version of 7. 
 
 ## OpenCV 2.4.9
 We use opencv for image capture. 
