@@ -33,6 +33,7 @@ Several components in the low level system need to communicate in a structured m
 ## Reading State Machine
 
 Start in the SYNC state on a new connection.
+
 1. SYNC - Wait to see a footer byte. Throw away any data found.
 2. READ - Buffer the next 5 bytes on the wire. These might be valid data.
 3. VERIFY - Check that the next byte is a footer byte. If it is, parse data to ID and data; go back to READ. If not this was not a valid packet; dump buffer, return to SYNC state, and record error.
