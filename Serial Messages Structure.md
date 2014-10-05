@@ -8,6 +8,9 @@ Several components in the low level system need to communicate in a structured m
 | RBSM_MID_ENC_TICKS_RESET    | 1            | Encoder ticks since reset. |
 | RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset. |
 | ...                         |              | |
+| RBSM_MID_MEGA_STEER_ANGLE   | 10           | Steering angle set to/reported from the Mega. 16-bit signed integer sign extended to 32 bit signed. |
+| RBSM_MID_MEGA_BRAKE_STATE   | 11           | Brake state set to/reported from the Mega. 0 = engaged, !0 = disengaged. |
+| ...                         |              | |
 | RBSM_MID_RESERVED           | 252          | Reserved as the message footer (0xFC) |
 | RBSM_MID_ERROR              | 254          | Error code reporting from device. |
 | RBSM_MID_DEVICE_ID          | 255          | Device ID to identify this connection. |
