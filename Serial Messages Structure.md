@@ -1,0 +1,38 @@
+Several components in the low level system need to communicate in a structured manner. This simple serial packet structure can be used to send messages both direction (surface to arduino, arduino to surface). Each message type has 4 bytes of data in a single message. Although there is no error correction (yet), there is out-of-sync detection. Data is sent periodically in both directions, but there is no connection between the 2 streams. We assume that stray characters are not send between packets, so we watch for the last footer to know where to start buffering this packet. If the footer appears in the data, we might think this is the end of a packet and start recording, but we will dump the data when there is not a footer on the end of the current packet.
+
+## Message Types
+
+| Define Name                 | ID (base 10) | Description |
+|-----------------------------|--------------|-------------|
+| RBSM_MID_ENC_TICKS_LAST     | 0            | Encoder ticks since last message. |
+| RBSM_MID_ENC_TICKS_RESET    | 1            | Encoder ticks since reset. |
+| RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset. |
+| ...                         |              | |
+| RBSM_MID_RESERVED           | 252          | Reserved as the message footer (0xFC) |
+| RBSM_MID_ERROR              | 254          | Error code reporting from device. |
+| RBSM_MID_DEVICE_ID          | 255          | Device ID to identify this connection. |
+
+## Device Types
+
+| Define Name                 | ID (base 10) | Description |
+|-----------------------------|--------------|-------------|
+| RBSM_DID_MEGA               | 0            | Steering/brake/RC manager on the Arduino Mega. |
+| RBSM_DID_DRIVE_ENCODER      | 1            | (Drive) encoder for reporting forward speed. |
+
+## Packet Structure
+
+| Byte | Content    | Description |
+|------|------------|-------------|
+| 0    | Message ID | First byte send on the wire. |
+| 1    | Data[3]    | Most significant data byte. |
+| 2    | Data[2]    | |
+| 3    | Data[1]    | |
+| 4    | Data[0]    | Least significant data byte. |
+| 5    | Footer     | Known footer byte (0xFC). |
+
+## Reading State Machine
+
+1. SYNC - Wait to see a footer byte. Throw away any data found.
+2. READ - Buffer the next 5 bytes on the wire. These might be valid data.
+3. VERIFY - Check that the next byte is a footer byte. If it is, parse data to ID and data; go back to READ. If not this was not a valid packet; dump buffer, return to SYNC state, and record error.
+
