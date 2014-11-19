@@ -8,9 +8,12 @@ Robo Buggy is a complex cyber physical system with many layers.
 <li>push code to git hub have it have full coverage with coverity[http://www.coverity.com/]</li>
 </ol>
 
-Testing before buggy is certified for rolls:
-         TODO
-Day of testing:
+<li>Testing before buggy is certified for rolls:</li>
+<ol>
+  <li>TODO</li>
+</ol>
+
+<li>Day of testing:</li>
     Testing in Shop:
            Check static mechanical stability of hardware:
                  TODO detail test
