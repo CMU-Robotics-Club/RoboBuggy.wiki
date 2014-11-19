@@ -16,9 +16,10 @@ Robo Buggy is a complex cyber physical system with many layers.
 <li>Day of testing:</li>
 <ol>
     <li>Testing in Shop:</li>
-           Check static mechanical stability of hardware:
+     <ul>
+         <li>  Check static mechanical stability of hardware : </li>
                  TODO detail test
-     Testing at rolls (before free roll):
+         <li> Testing at rolls (before free roll): </li>
            * Test brakes and steering at speed (push buggy fast on side walk, have it break after buggy stops release breaks and reapply them a few seconds later, effectively capes)
            * Push buggy through Chute at speed
            * test Estop at a random point along walk around
