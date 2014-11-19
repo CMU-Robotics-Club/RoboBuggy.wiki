@@ -10,6 +10,7 @@ Robo Buggy is a complex cyber physical system with many layers.
 
 <li>Testing before buggy is certified for rolls</li>
 <ol>
+  <li> TODO talk about test bench </li>
   <li>TODO</li>
 </ol>
 <li>Day of testing</li>
