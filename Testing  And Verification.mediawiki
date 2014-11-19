@@ -7,7 +7,6 @@ Robo Buggy is a complex cyber physical system with many layers.
 <li>push code to git hub have it pass all static tests at coverity[http://www.coverity.com/]</li>
 <li>push code to git hub have it have full coverage with coverity[http://www.coverity.com/]</li>
 </ol>
-</ul>
 
 Testing before buggy is certified for rolls:
          TODO
@@ -27,3 +26,4 @@ Day of testing:
                      * ensure IMU is reporting (turn buggy 180 degrees and ensure that values match) 
                      * Check lights, 
                      * Check Servo goes to desired locations,
+</ul>
