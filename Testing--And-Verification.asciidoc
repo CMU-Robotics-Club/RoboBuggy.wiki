@@ -17,9 +17,10 @@ Day of testing:
            * Push buggy through Chute at speed
            * test Estop at a random point along walk around
            * walk the buggy around the course and ensure that the buggy behaves properly
-          
-        
-*   
-*     Check lights, 
-*     Check Servo goes to desired locations,
-*     Check System Dynamically
+           * Run system test:
+                     * ensure GPS lock ( location is correct)
+                     * ensure getting camera feed from all three webcams
+                     * ensure encoders are reporting (spin wheel a set distance and see if it matches predicted)
+                     * ensure IMU is reporting (turn buggy 180 degrees and ensure that values match) 
+                     * Check lights, 
+                     * Check Servo goes to desired locations,
