@@ -12,24 +12,26 @@ Robo Buggy is a complex cyber physical system with many layers.
 <ol>
   <li>TODO</li>
 </ol>
-
 <li>Day of testing</li>
 <ol>
     <li>Testing in Shop</li>
      <ul>
-         <li>  Check static mechanical stability of hardware : </li>
+         <li>  Check static mechanical stability of hardware</li>
                  TODO detail test
-         <li> Testing at rolls (before free roll): </li>
-           * Test brakes and steering at speed (push buggy fast on side walk, have it break after buggy stops release breaks and reapply them a few seconds later, effectively capes)
-           * Push buggy through Chute at speed
-           * test Estop at a random point along walk around
-           * walk the buggy around the course and ensure that the buggy behaves properly
-           * Run system test:
-                     * ensure GPS lock ( location is correct)
-                     * ensure getting camera feed from all three webcams
-                     * ensure encoders are reporting (spin wheel a set distance and see if it matches predicted)
-                     * ensure IMU is reporting (turn buggy 180 degrees and ensure that values match) 
-                     * Check lights, 
-                     * Check Servo goes to desired locations,
+         <li> Testing at rolls (before free roll)</li>
+         <li>Test brakes and steering at speed (push buggy fast on side walk, have it break after buggy stops release breaks and reapply them a few seconds later, effectively capes)</li>
+         <li>Push buggy through Chute at speed</li>
+         <li>test E stop at a random point along walk around</li>
+         <li>walk the buggy around the course and ensure that the buggy behaves properly</li>
+         <li>Run system test</li>
+          <ul>
+               <li>ensure GPS lock ( location is correct)</li>
+               <li>ensure getting camera feed from all three webcams</li>
+               <li>ensure encoders are reporting (spin wheel a set distance and see if it matches predicted </li>
+               <li>ensure IMU is reporting (turn buggy 180 degrees and ensure that values match)</li> 
+               <li>Check lights</li> 
+               <li>Check Servo goes to desired locations</li>
+          </ul>
+     </ul>
 </ol>
 </ul>
