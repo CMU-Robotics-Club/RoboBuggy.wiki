@@ -14,7 +14,8 @@ Robo Buggy is a complex cyber physical system with many layers.
 </ol>
 
 <li>Day of testing:</li>
-    Testing in Shop:
+<ol>
+    <li>Testing in Shop:</li>
            Check static mechanical stability of hardware:
                  TODO detail test
      Testing at rolls (before free roll):
@@ -29,4 +30,5 @@ Robo Buggy is a complex cyber physical system with many layers.
                      * ensure IMU is reporting (turn buggy 180 degrees and ensure that values match) 
                      * Check lights, 
                      * Check Servo goes to desired locations,
+</ol>
 </ul>
