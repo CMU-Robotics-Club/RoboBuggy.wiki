@@ -8,6 +8,10 @@ push code to git hub have it have full coverage with coverity[http://www.coverit
 Testing before buggy is certified for rolls:
          TODO
 
+<ul>
+<li> 1 </li>
+<li> 2 </li>
+</ul>
 Day of testing:
     Testing in Shop:
            Check static mechanical stability of hardware:
