@@ -1,8 +1,8 @@
 Robo Buggy is a complex cyber physical system with many layers.  
 
 <ul>
-<ol>
 <li>Testing before software is marked as stable (ready for rolls):</li>
+<ol>
 <li>push code to git hub have it pass all dynamic tests at https://travis-ci.org/[Travis CI]</li>
 <li>push code to git hub have it pass all static tests at coverity[http://www.coverity.com/]</li>
 <li>push code to git hub have it have full coverage with coverity[http://www.coverity.com/]</li>
