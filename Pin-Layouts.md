@@ -1,6 +1,9 @@
-Input Pins\n
-Steering Pin - 2\n
+Input Pins
+
+Steering Pin - 2
+
 Brake Pin - 21
+
 "Auton" Pin - 20
 Encoder Pin - 7 //unused?
 Voltage Read - A0
