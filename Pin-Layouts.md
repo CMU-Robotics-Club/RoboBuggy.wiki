@@ -1,5 +1,5 @@
-Input Pins
-Steering Pin - 2
+Input Pins\n
+Steering Pin - 2\n
 Brake Pin - 21
 "Auton" Pin - 20
 Encoder Pin - 7 //unused?
