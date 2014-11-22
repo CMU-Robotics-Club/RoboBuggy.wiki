@@ -15,3 +15,4 @@
 **Connections to the Arduino Nano**
 * Encoders
 
+IMU baud rade 57600
