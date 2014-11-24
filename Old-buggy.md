@@ -6,8 +6,7 @@ TODO
 <ul>
 <li> Hall effect (Encoder) </li>
 <li> IMU </li>
-<li> Cameras(3x) </li>
-<li>
+<li> Cameras(3x)
 <ol>
 <li> Front </li>
  <li> Push bar Overlooking</li>
