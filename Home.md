@@ -9,3 +9,8 @@ Buggy is an annual relay race held at CMU which presents a unique set of enginee
 
 ## Set up OPEN cv for eclipse 
 http://docs.opencv.org/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
+
+## install ffmpeg on ubuntu 14.04
+sudo apt-add-repository ppa:mc3man/trusty-media
+sudo apt-get update
+sudo apt-get install ffmpeg gstreamer0.10-ffmpeg
