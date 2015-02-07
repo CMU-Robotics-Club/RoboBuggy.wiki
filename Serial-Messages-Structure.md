@@ -12,10 +12,12 @@ Several components in the low level system need to communicate in a structured m
 | RBSM_MID_MEGA_BRAKE_STATE   | 21           | Brake state set to/reported from the Mega. 0 = engaged, !0 = disengaged. |
 | RBSM_MID_MEGA_AUTON_STATE   | 22           | Autonomous switch state. 0 = RC, !0 = Surface control. |
 | RBSM_MID_MEGA_BATTERY_LEVEL | 23           | Battery level reported in mV as an unsigned 32 bit number. |
+| LIGHTING_ID                 | 24           | ID for message to lighting system |
 | ...                         |              | |
 | RBSM_MID_RESERVED           | 252          | Reserved as the message footer (0xFC) |
 | RBSM_MID_ERROR              | 254          | Error code reporting from device. |
 | RBSM_MID_DEVICE_ID          | 255          | Device ID to identify this connection. |
+
 
 ## Device Types
 
