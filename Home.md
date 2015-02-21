@@ -4,8 +4,8 @@ Buggy is an annual relay race held at CMU which presents a unique set of enginee
 
 
 ## Embedded
-* [Serial Message Structure](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/Serial-Messages-Structure)
-
+* [Serial Message Structure](Serial-Messages-Structure)
+* [Hardware Usage - Mega](Hardware-Usage-Mega)
 
 ## Set up OPEN cv for eclipse 
 http://docs.opencv.org/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
