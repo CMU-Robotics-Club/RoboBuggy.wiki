@@ -5,7 +5,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 ## Pins
 
 | Pin Number | Pin Name / Alt. Outputs  | Arduino    | Used | Purpose |
-+------------+--------------------------+------------+------+---------+
+|------------|--------------------------|------------|------|---------|
 | 1          | PG5 ( OC0B )             | D4 (PWM)   |      |         |
 | 2          | PE0 ( RXD0/PCINT8 )      | D0 (RX0)   | Yes  | RBSM    |
 | 3          | PE1 ( TXD0 )             | D1 (TX0)   | Yes  | RBSM    |
@@ -110,5 +110,5 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 ## Timers
 
 | Timer  |
-+--------+
+|--------|
 | TIMER0 |
