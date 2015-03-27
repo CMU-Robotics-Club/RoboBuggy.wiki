@@ -14,7 +14,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 6          | PE4 ( OC3B/INT4 )           | D2 (PWM)   |       |         |
 | 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   |       |         |
 | 8          | PE6 ( T3/INT6 )             |            |       |         |
-| 9          | PE7 ( CLKO/ICP3/INT7 )      |            | Yes   | RC Auton |
+| 9          | PE7 ( CLKO/ICP3/INT7 )      |            | Yes   | RC Auton (wrong?)|
 | 10         | VCC                         | VCC        | Yes   | Power   |
 | 11         | GND                         | GND        | Yes   | Power   |
 | 12         | PH0 ( RXD2 )                | D17 (RX2)  |       |         |
@@ -40,8 +40,8 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 32         | GND                         | GND        | Yes   |         |
 | 33         | XTAL2                       | XTAL2      | Yes   | Crystal |
 | 34         | XTAL1                       | XTAL1      | Yes   | Crystal |
-| 35         | PL0 ( ICP4 )                | D49        | Yes   | RC Steering |
-| 36         | PL1 ( ICP5 )                | D48        | Yes   | RC Brake |
+| 35         | PL0 ( ICP4 )                | D49        | Yes   | RC Steering (wrong?)|
+| 36         | PL1 ( ICP5 )                | D48        | Yes   | RC Brake (wrong?) |
 | 37         | PL2 ( T5 )                  | D47        |       |         |
 | 38         | PL3 ( OC5A )                | D46 (PWM)  |       |         |
 | 39         | PL4 ( OC5B )                | D45 (PWM)  |       |         |
