@@ -35,7 +35,7 @@ Several components in the low level system need to communicate in a structured m
 | 2    | Data[2]    | |
 | 3    | Data[1]    | |
 | 4    | Data[0]    | Least significant data byte. |
-| 5    | Footer     | Known footer byte (0xFC). |
+| 5    | Footer     | Known footer byte (0x0A). |
 
 ## Reading State Machine
 
