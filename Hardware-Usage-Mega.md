@@ -107,6 +107,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 99         | GND                         | GND        | N/A       | Power   |
 | 100        | AVCC                        | VCC        | N/A       | Power   |
 
+
 ## Timers
 
 | Timer  | Size   | Alt. Capability | Used? | Purpose |
