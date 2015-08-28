@@ -1,1 +1,0 @@
-TODO describe the buggy's  Controller (should be on the Arduino? )
