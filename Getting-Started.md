@@ -3,7 +3,7 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
 # Getting connected 
   * Join our facebook group https://www.facebook.com/groups/616400365084662/ 
   * subscribe to any mailing list which interest you 
-  \T *https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy-software
+        * https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy-software
 
 # Tools we use
 
