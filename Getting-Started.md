@@ -15,7 +15,7 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
 ## Electrical 
 ## Software 
 ### Getting started with GIT
-    Git
+    Git is version control software that allows for users to track changes that they or others make.  It also allows for multiple people to contribute to software development at the same time. 
 ### Getting started with eclipse
     
 
