@@ -12,6 +12,8 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
  
 # Tools we use
 ## Mechanical
+SolidWorks
+Roboclub shop tools
 ## Electrical 
 ## Software 
 
