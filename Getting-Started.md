@@ -11,8 +11,12 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
   * Get someone to add you to the teams google drive
  
 # Tools we use
+## Mechanical
+## Electrical 
+## Software 
+### Getting started with GIT
     Git
-    Eclipse 
+### Getting started with eclipse
     
 
 # System Overview
