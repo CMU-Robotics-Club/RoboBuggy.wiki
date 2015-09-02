@@ -8,6 +8,7 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
   * If you are interested in Mechanical subscribe to  https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy-mechanical
   * Get someone to add you to the group me 
   * make an account on git hub and subscribe to this repository  
+  * Get someone to add you to the teams google drive
  
 # Tools we use
     Git
@@ -15,3 +16,5 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
     
 
 # System Overview
+
+# Useful links 
