@@ -16,6 +16,9 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
 ## Software 
 ### Getting started with GIT
     Git is version control software that allows for users to track changes that they or others make.  It also allows for multiple people to contribute to software development at the same time. 
+
+You should learn at a high level how git works by playing and completing: 
+http://pcottle.github.io/learnGitBranching/   It can be frustrating at times, but it is worth it to complete
 ### Getting started with eclipse
     
 
