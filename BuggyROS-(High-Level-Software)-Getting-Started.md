@@ -3,6 +3,9 @@ So you want to write an autonomous buggy....
 
 This page presents three topics; **WHAT** BuggyROS is, a bit of **WHY** BuggyROS is how it is, and **HOW** to use this knowledge to write something useful. 
 
+Philosophy and Assumptions
+---------------------------
+
 To write an Autonomous robot, you need to write multiple genres of software. 
 
 One is robotics software. Robotics software is theoretical and algorithmic in nature, but rather than being interested in the fastest ways to sort a list or the cost of rebalancing a tree in the worst case, it is interested in transforming measurements in coordinate frames, or using measurements of multiple sensors to yield a composite measurement better than any one.  
