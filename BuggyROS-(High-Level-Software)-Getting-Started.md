@@ -44,6 +44,16 @@ Before you continue, make sure that the following sentences completely make sens
 * Source nodes have only publishers and no subscribers; an example of a source node is the GPS node. It receives a string message from the serial port, decodes the format into a GpsMessage, and publishes that to the "Sensors.GPS" channel.
 * Sink nodes have only subscribers and no publishers; an example of a sink node is the Steering node. It receives a message with the steering angle, and outputs bytes over serial to low-level software corresponding to this command. 
 
+**How** to write your own Node
+------------------------------
+
+The below assumes a cursory knowledge of object-oriented programming (a post 15-112 knowledge is completely sufficient). 
+
+Here are the Java types of the concepts we talked about above.
+
+    String topicName;
+    Message
+
 ### 
 
 _Note that these concepts are not new; They are seen in everything from real ROS, to ZeroMQ to Windows._
