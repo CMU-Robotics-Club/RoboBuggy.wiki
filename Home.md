@@ -7,7 +7,7 @@ Buggy is an annual relay race held at CMU which presents a unique set of enginee
 * [Serial Message Structure](Serial-Messages-Structure)
 * [Hardware Usage - Mega](Hardware-Usage-Mega)
 
-## Set up OPEN cv for eclipse 
+## Set up OpenCVvfor eclipse 
 http://docs.opencv.org/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
 
 ## install ffmpeg on ubuntu 14.04
