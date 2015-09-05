@@ -1,6 +1,6 @@
 Hello and welcome to robobuggy! We are super glad to have you join our team this page is meant to be a jumping off point about how to get up to speed on the project!  
 
-# Getting connected 
+# Getting Connected 
   * Become a member of the robotics club https://roboticsclub.org/ 
   * Join our facebook group https://www.facebook.com/groups/616400365084662/ 
   * Subscribe to https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy
