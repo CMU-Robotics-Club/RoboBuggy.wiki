@@ -50,4 +50,5 @@ You can use pretty much what ever you want.  We mostly use Java and C, with a li
     TODO
 
 # Useful links 
+   CMU Buggy Alumni Website http://cmubuggy.org/
    TODO
