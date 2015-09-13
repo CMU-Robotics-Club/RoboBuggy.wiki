@@ -7,5 +7,5 @@
 * Audrey Yeoh
 
 # Alumni
-Matt Sebek
-Kevin Brennan 
+* Matt Sebek
+* Kevin Brennan 
