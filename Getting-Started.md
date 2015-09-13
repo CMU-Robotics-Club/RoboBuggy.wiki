@@ -62,3 +62,15 @@ You can use pretty much what ever you want.  We mostly use Java and C, with a li
 # Useful links 
    CMU Buggy Alumni Website http://cmubuggy.org/
    TODO
+
+## Embedded
+* [Serial Message Structure](Serial-Messages-Structure)
+* [Hardware Usage - Mega](Hardware-Usage-Mega)
+
+## Set up OpenCV for eclipse 
+http://docs.opencv.org/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
+
+## install ffmpeg on ubuntu 14.04
+sudo apt-add-repository ppa:mc3man/trusty-media
+sudo apt-get update
+sudo apt-get install ffmpeg gstreamer0.10-ffmpeg
