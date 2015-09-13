@@ -17,8 +17,6 @@ Roboclub shop tools
 ## Electrical 
 ## Software 
 
-### Terminal
-     TODO
 ### Getting started with GIT
 
 Git is version control software that allows for users to track changes that they or others make.  It also allows for multiple people to contribute to software development at the same time. 
@@ -47,7 +45,19 @@ If you ever have a question about git try using google, http://git-scm.com/ or a
 You can use pretty much what ever you want.  We mostly use Java and C, with a little C++, python, bash scripts and Matlab 
 
 # System Overview
-    TODO
+    The sensors which we currently have: 
+       * Encoder
+       * Potentiometer
+       * Inertial Measurement Unit
+       * GPS
+       * voltage Sensor
+       * Camera
+
+    The system has two actuators: 
+       * Front wheel servo
+       * Pneumatic Breaks
+
+   The control system is separated into two parts high level which runs on a surface pro 2 and low level which runs on an Arduino mega 
 
 # Useful links 
    CMU Buggy Alumni Website http://cmubuggy.org/
