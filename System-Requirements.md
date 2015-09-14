@@ -1,5 +1,8 @@
 Robobuggy may be referred to as buggy
 
+#Definitions
+
+
 #Requirements 
 * R1 The buggy should drive around the sweepstakes course.
 * R2 The buggy shall estop as soon as the operator press a stop button
@@ -10,6 +13,8 @@ Robobuggy may be referred to as buggy
 * R7 The buggy shall estop if it ever loses connection to the driving computer if in autonomous mode
 * R8 The buggy shall estop if the buggy ever thinks it is outside of a safe location.
 * R9 The buggy should attempt to stay inside the safe operation zone  
+* R10 The buggy shall deploy breaks if it ever loses power
+* R11 The buggy shall deploy breaks if it ever loses pneumatic pressure 
 
 #Features
 * F1 The buggy should indicate to those around it before it makes a major change in state 
