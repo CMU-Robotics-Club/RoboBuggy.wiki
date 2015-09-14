@@ -8,6 +8,8 @@ Robobuggy may be referred to as buggy
 * R5 The buggy shall be drivable by a human off board
 * R6 The buggy shall be drivable by a onboard computer
 * R7 The buggy shall estop if it ever loses connection to the driving computer if in autonomous mode
+* R8 The buggy shall estop if the buggy ever thinks it is outside of a safe location.
+* R9 The buggy should attempt to stay inside the safe operation zone  
 
 #Features
 * F1 The buggy should indicate to those around it before it makes a major change in state 
