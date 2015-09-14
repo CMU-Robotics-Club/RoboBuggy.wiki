@@ -5,6 +5,9 @@ Robobuggy may be referred to as buggy
 * R2 The buggy shall estop as soon as the operator press a stop button
 * R3 The buggy shall estop as soon as it is detected that the operator controller is not present
 * R4 The buggy should follow all sweepstakes rules 
+* R5 The buggy shall be drivable by a human off board
+* R6 The buggy shall be drivable by a onboard computer
+* R7 The buggy shall estop if it ever loses connection to the driving computer if in autonomous mode
 
 #Features
 * F1 The buggy should indicate to those around it before it makes a major change in state 
