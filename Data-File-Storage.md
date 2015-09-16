@@ -4,15 +4,21 @@ This system is designed to allow for users to access arbitrary log data files as
 
 # Use cases
 ## Want to replay a log file 
+### scenario(process)
 
 ## Want to Edit a log file
+### scenario(process)
 
 ## Want to upload a new log file
+### scenario(process)
+#### Have accesses to Server
+#### Does  not have accesses to the server 
 
 ## Want to delete a log file
   This action is not supported at this time
 
 ## Want to get stats about log files
+### scenario(process)
 
 # Implementation
 
