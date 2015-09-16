@@ -12,7 +12,18 @@ This system is designed to allow for users to access arbitrary log data files as
 ## Want to upload a new log file
 ### scenario(process)
 #### Have accesses to Server
+* Create a log file (marked as not uploaded)
+* Connect to the server
+* Send file to the server 
+* Mark file as being on the server
+
 #### Does  not have accesses to the server 
+* Create a log file (marked as not uploaded)
+* Try to Connect to the server
+* ReTry to Connect to the server
+* On next startup Try to connect to the server
+* If it can connect upload the file
+* After the file has been uploaded (marked as uploaded)
 
 ## Want to delete a log file
   This action is not supported at this time
