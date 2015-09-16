@@ -14,5 +14,8 @@ This system is designed to allow for users to access arbitrary log data files as
 
 ## Want to get stats about log files
 
+# Implementation
+
+It was decided to sue Google drive to store all of our log files.  Google provides academic users with unlimited google drive space. Additionally they expose an api for pragmatic access to [Drive](https://developers.google.com/drive/v2/reference/).
 
 
