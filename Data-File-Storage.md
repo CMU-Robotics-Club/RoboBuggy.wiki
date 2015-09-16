@@ -5,9 +5,16 @@ This system is designed to allow for users to access arbitrary log data files as
 # Use cases
 ## Want to replay a log file 
 ### scenario(process)
+TODO
 
 ## Want to Edit a log file
 ### scenario(process)
+* Download a copy of a log file
+* (optional) Make a copy of the log 
+* User edits the log file
+* User tells program to upload
+* program marks log file as not uploaded
+* program uploads the same as for new log file
 
 ## Want to upload a new log file
 ### scenario(process)
@@ -30,9 +37,10 @@ This system is designed to allow for users to access arbitrary log data files as
 
 ## Want to get stats about log files
 ### scenario(process)
+  TODO
 
 # Implementation
 
 It was decided to sue Google drive to store all of our log files.  Google provides academic users with unlimited google drive space. Additionally they expose an api for pragmatic access to [Drive](https://developers.google.com/drive/v2/reference/).
 
-
+TODO
