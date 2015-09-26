@@ -1,0 +1,9 @@
+When compiling, the makefile runs the fingerprint.py script.  Fingerprint.py creates a headerfile for which the main purpose is to keep track of what code is running on the buggy.  This is accomplished by the following definitions in the created fingerprint.h file:
+- COMPDATE : "DD:MM:YYYY" (day month year) of compilation as a string
+- COMPTIME : "HH:MM:SS" (hour minute second) of compilation as a string
+- BRANCHNAME : Name of the current git branch as a string
+- HEXCOMMITHASH : Hash of the current commit as a hexadecimal number
+- STRCOMMITHASH : Hash of the current commit as a string
+- CLEANSTATUS : Boolean indicating whether the working directory has had any changes since the most recent commit
+
+There is another definition, HOSTNAME, a string of the name of the computer on which compilation occurred, but we currently do not have a use for it.  In the future it can be used for accountability purposes.
