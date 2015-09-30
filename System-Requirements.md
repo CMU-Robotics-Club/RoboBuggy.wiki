@@ -20,3 +20,28 @@ Robobuggy may be referred to as buggy
 * F1 The buggy should indicate to those around it before it makes a major change in state 
 * F2 The buggy should be able to replay the sensor data it received during any run
 * F3 The buggy should warn the user if a sensor is not operating properly 
+
+
+#Scenarios
+
+##Scenario S1: Remote Stop EStop
+### Preconditions
+1. Buggy is operating as expected (correctly)
+2. Remote is on and in communication with the buggy
+3. Buggy is moving 
+4. Brakes are up
+
+###Scenario
+1. Driver flips Estop button
+2. Radio receives Estop
+3. Radio signal is sent to control Arduino
+4. Arduino decodes signal as EStop
+5. Arduino command solenoids to deploy brakes
+6. Brakes deploy 
+7. Buggy stops because of friction
+
+### Postconditions 
+brakes are down
+Buggy is not moving
+
+##Scenario S2: 
