@@ -18,4 +18,4 @@ Also, you might need this line:
 which will make sure that rxtx is able to read the serial port. Otherwise you'll have to create a symlink.
 
 Also, here's a link to the FAQ:
-`http://rxtx.qbang.org/wiki/index.php/FAQ`
+http://rxtx.qbang.org/wiki/index.php/FAQ
