@@ -6,13 +6,15 @@ Several components in the low level system need to communicate in a structured m
 |-----------------------------|--------------|-------------|
 | RBSM_MID_ENC_TICKS_LAST     | 0            | Encoder ticks since last message. |
 | RBSM_MID_ENC_TICKS_RESET    | 1            | Encoder ticks since reset. |
-| RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset. |
+| RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset in microseconds. |
 | ...                         |              | |
-| RBSM_MID_MEGA_STEER_ANGLE   | 20           | Steering angle set to/reported from the Mega. 16-bit signed integer sign extended to 32 bit signed. |
+| RBSM_MID_MEGA_STEER_ANGLE   | 20           | Steering angle set to/reported from the Mega. Signed int in thousands of a degree with center at 0. |
 | RBSM_MID_MEGA_BRAKE_STATE   | 21           | Brake state set to/reported from the Mega. 0 = engaged, !0 = disengaged. |
 | RBSM_MID_MEGA_AUTON_STATE   | 22           | Autonomous switch state. 0 = RC, !0 = Surface control. |
 | RBSM_MID_MEGA_BATTERY_LEVEL | 23           | Battery level reported in mV as an unsigned 32 bit number. |
-| LIGHTING_ID                 | 24           | ID for message to lighting system |
+| RBSM_MID_MEGA_STEER_FEEDBACK | 24           | Steering angle feedback reported from the Mega. Signed int in thousands of a degree with center at 0. |
+| ...                         |              | |
+| LIGHTING_ID                 | 50           | ID for message to lighting system |
 | ...                         |              | |
 | RBSM_MID_RESERVED           | 252          | Reserved as the message footer (0xFC) |
 | RBSM_MID_ERROR              | 254          | Error code reporting from device. |
