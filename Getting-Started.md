@@ -64,7 +64,7 @@ You can use pretty much what ever you want.  We mostly use Java and C, with a li
    TODO
 
 ## Embedded
-* [Serial Message Structure](Serial-Messages-Structure)
+* [RoboBuggy Serial Messages (RBSM)](RoboBuggy-Serial-Messages-(RBSM))
 * [Hardware Usage - Mega](Hardware-Usage-Mega)
 
 ## Set up OpenCV for eclipse 
