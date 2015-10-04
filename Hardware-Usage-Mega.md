@@ -12,7 +12,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 4          | PE2 ( XCK0/AIN0 )           |            |           |         |
 | 5          | PE3 ( OC3A/AIN1 )           | D5 (PWM)   | Out       | Brake Indicator Light |
 | 6          | PE4 ( OC3B/INT4 )           | D2 (PWM)   | In        | Steering RC Pulse |
-| 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   | In        | Wheel Encoder |
+| 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   |           |         |
 | 8          | PE6 ( T3/INT6 )             |            |           |         |
 | 9          | PE7 ( CLKO/ICP3/INT7 )      |            |           |         |
 | 10         | VCC                         | VCC        | N/A       | Power   |
@@ -50,7 +50,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 42         | PL7                         | D42        |           |         |
 | 43         | PD0 ( SCL/INT0 )            | D21 (SCL)  | In        | Brake RC Pulse |
 | 44         | PD1 ( SDA/INT1 )            | D20 (SDA)  | In        | Auton RC Pulse |
-| 45         | PD2 ( RXDI/INT2 )           | D19 (RX1)  |           |         |
+| 45         | PD2 ( RXDI/INT2 )           | D19 (RX1)  | In        | Wheel Encoder |
 | 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  |           |         |
 | 47         | PD4 ( ICP1 )                |            |           |         |
 | 48         | PD5 ( XCK1 )                |            |           |         |
@@ -93,14 +93,14 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 85         | PK4 ( ADC12/PCINT20 )       | A12        |           |         |
 | 86         | PK3 ( ADC11/PCINT19 )       | A11        |           |         |
 | 87         | PK2 ( ADC10/PCINT18 )       | A10        |           |         |
-| 88         | PK1 ( ADC9/PCINT17 )        | A9         |           |         |
+| 88         | PK1 ( ADC9/PCINT17 )        | A9         | In        | Steering Pot |
 | 89         | PK0 ( ADC8/PCINT16 )        | A8         |           |         |
 | 90         | PF7 ( ADC7 )                | A7         |           |         |
 | 91         | PF6 ( ADC6 )                | A6         |           |         |
 | 92         | PF5 ( ADC5/TMS )            | A5         |           |         |
 | 93         | PF4 ( ADC4/TMK )            | A4         |           |         |
 | 94         | PF3 ( ADC3 )                | A3         |           |         |
-| 95         | PF2 ( ADC2 )                | A2         | In        | Steering Pot |
+| 95         | PF2 ( ADC2 )                | A2         |           |         |
 | 96         | PF1 ( ADC1 )                | A1         |           |         |
 | 97         | PF0 ( ADC0 )                | A0         | In        | Battery Voltage |
 | 98         | AREF                        | AREF       |           |         |
