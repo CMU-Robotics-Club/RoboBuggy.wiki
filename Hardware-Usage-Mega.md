@@ -12,13 +12,13 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 4          | PE2 ( XCK0/AIN0 )           |            |           |         |
 | 5          | PE3 ( OC3A/AIN1 )           | D5 (PWM)   | Out       | Brake Indicator Light |
 | 6          | PE4 ( OC3B/INT4 )           | D2 (PWM)   | In        | Steering RC Pulse |
-| 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   |           |         |
+| 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   | In        | Wheel Encoder |
 | 8          | PE6 ( T3/INT6 )             |            |           |         |
 | 9          | PE7 ( CLKO/ICP3/INT7 )      |            |           |         |
 | 10         | VCC                         | VCC        | N/A       | Power   |
 | 11         | GND                         | GND        | N/A       | Power   |
-| 12         | PH0 ( RXD2 )                | D17 (RX2)  |           |         |
-| 13         | PH1 ( TXD2 )                | D16 (TX2)  |           |         |
+| 12         | PH0 ( RXD2 )                | D17 (RX2)  | In        | Debug Serial |
+| 13         | PH1 ( TXD2 )                | D16 (TX2)  | Out       | Debug Serial |
 | 14         | PH2 ( XCK2 )                |            |           |         |
 | 15         | PH3 ( OC4A )                | D6 (PWM)   |           |         |
 | 16         | PH4 ( OC4B )                | D7 (PWM)   |           |         |
@@ -50,8 +50,8 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 42         | PL7                         | D42        |           |         |
 | 43         | PD0 ( SCL/INT0 )            | D21 (SCL)  | In        | Brake RC Pulse |
 | 44         | PD1 ( SDA/INT1 )            | D20 (SDA)  | In        | Auton RC Pulse |
-| 45         | PD2 ( RXDI/INT2 )           | D19 (RX1)  | In        | Debug Serial |
-| 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  | Out       | Debug Serial |
+| 45         | PD2 ( RXDI/INT2 )           | D19 (RX1)  |           |         |
+| 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  |           |         |
 | 47         | PD4 ( ICP1 )                |            |           |         |
 | 48         | PD5 ( XCK1 )                |            |           |         |
 | 49         | PD6 ( T1 )                  |            |           |         |
@@ -100,7 +100,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 92         | PF5 ( ADC5/TMS )            | A5         |           |         |
 | 93         | PF4 ( ADC4/TMK )            | A4         |           |         |
 | 94         | PF3 ( ADC3 )                | A3         |           |         |
-| 95         | PF2 ( ADC2 )                | A2         |           |         |
+| 95         | PF2 ( ADC2 )                | A2         | In        | Steering Pot |
 | 96         | PF1 ( ADC1 )                | A1         |           |         |
 | 97         | PF0 ( ADC0 )                | A0         | In        | Battery Voltage |
 | 98         | AREF                        | AREF       |           |         |
