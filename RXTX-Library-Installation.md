@@ -11,7 +11,7 @@ Right click on the project, and add Jar/Folder to the build path:
 `/usr/share/java/RXTXcomm.jar`
 
 Then, within that very .jar, you'll need to point it to the native library (.so) folder located at:
-`/usr/lib/ini`
+`/usr/lib/jni`
 
 Also, you might need this line:
 `System.setProperty("gnu.io.rxtx.SerialPorts", PORT_NAME);`
