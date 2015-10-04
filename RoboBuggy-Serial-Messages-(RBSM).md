@@ -6,7 +6,7 @@ Several components in the low level system need to communicate in a structured m
 |-----------------------------|--------------|-------------|
 | RBSM_MID_ENC_TICKS_LAST     | 0            | Encoder ticks since last message. |
 | RBSM_MID_ENC_TICKS_RESET    | 1            | Encoder ticks since reset. |
-| RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset in microseconds. |
+| RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset in milliseconds. |
 | ...                         |              | |
 | RBSM_MID_MEGA_STEER_ANGLE   | 20           | Steering angle set to/reported from the Mega. Signed int in thousands of a degree with center at 0. |
 | RBSM_MID_MEGA_BRAKE_STATE   | 21           | Brake state set to/reported from the Mega. 0 = engaged, !0 = disengaged. |
