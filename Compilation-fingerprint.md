@@ -1,4 +1,4 @@
-When compiling, the makefile runs the fingerprint.py script.  Fingerprint.py creates a headerfile for which the main purpose is to keep track of what code is running on the buggy.  This is accomplished by the following definitions in the created fingerprint.h file:
+When compiling, the makefile runs the fingerprint.py script.  In order for this to run successfully, the user intending to compile must have python 2.7 installed.  Fingerprint.py creates a headerfile for which the main purpose is to keep track of what code is running on the buggy.  This is accomplished by the following definitions in the created fingerprint.h file:
 - FP_COMPDATE : "DD:MM:YYYY" (day month year) of compilation as a string
 - FP_COMPTIME : "HH:MM:SS" (hour minute second) of compilation as a string
 - FP_BRANCHNAME : Name of the current git branch as a string
