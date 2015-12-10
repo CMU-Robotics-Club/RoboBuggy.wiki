@@ -66,3 +66,16 @@ Buggy is not moving
 ###Post Conditions
    TODO
 
+# Component Requirements
+
+## Software
+
+## Hardware
+### High Level Computer
+#### Be able to run Java
+
+### Low Level Computer
+
+## Mechanical 
+
+
