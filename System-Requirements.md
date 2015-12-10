@@ -72,9 +72,12 @@ Buggy is not moving
 
 ## Hardware
 ### High Level Computer
-#### Be able to run Java
+* Be able to run Java
+* Be able to connect to sensors (USB)
+* Have an easy to use user interface
 
 ### Low Level Computer
+
 
 ## Mechanical 
 
