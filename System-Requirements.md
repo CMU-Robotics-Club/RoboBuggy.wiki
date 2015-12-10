@@ -46,7 +46,7 @@ Buggy is not moving
 
 ![sequence digram of remote Estop](requierments/RADIO_E_STOP.png "sequence digram of remote Estop")
 
-<img href=“” />
+
 
 ##Scenario S2: Autonomous is turned on
 
@@ -65,6 +65,13 @@ Buggy is not moving
    TODO
 ###Post Conditions
    TODO
+
+
+![sequence digram of remote Estop](requierments/RADIO_E_STOP.png "sequence digram of remote Estop")
+
+## Other Scenarios 
+![sequence digram of AutoDriving](requierments/AutoDriving.png "sequence digram of AutoDriving")
+![sequence digram of GettingOdomData](requierments/GettingOdomData.png "sequence digram of GettingOdomData")
 
 # Component Requirements
 
