@@ -48,4 +48,21 @@ Buggy is not moving
 
 <img href=“” />
 
-##Scenario S2: 
+##Scenario S2: Autonomous is turned on
+
+###Pre Conditions
+   TODO
+###Scenario
+   TODO
+###Post Conditions
+   TODO
+
+##Scenario S3: Autonomous is turned off
+
+###Pre Conditions
+   TODO
+###Scenario
+   TODO
+###Post Conditions
+   TODO
+
