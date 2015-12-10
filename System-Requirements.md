@@ -44,6 +44,8 @@ Robobuggy may be referred to as buggy
 brakes are down
 Buggy is not moving
 
-<img src=“requierments/RADIO_E_STOP.png” />
+![sequence digram of remote Estop](requierments/RADIO_E_STOP.png "sequence digram of remote Estop")
+
+<img href=“” />
 
 ##Scenario S2: 
