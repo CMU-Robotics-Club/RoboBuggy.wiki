@@ -44,4 +44,6 @@ Robobuggy may be referred to as buggy
 brakes are down
 Buggy is not moving
 
+<img href=“requierments/RADIO_E_STOP.png” />
+
 ##Scenario S2: 
