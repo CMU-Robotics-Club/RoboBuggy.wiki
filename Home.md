@@ -8,4 +8,6 @@ Buggy is an annual relay race held at CMU which presents a unique set of enginee
 
 [System Requierments](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/System-Requirements)
 
+Diagram RoboBuggy's control path
+![Digram of robobuggy's control path](requierments/Controler.png "Diagram of robobuggy's control path")
 
