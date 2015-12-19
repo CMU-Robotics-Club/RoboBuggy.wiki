@@ -1,0 +1,1 @@
+Each vision will publish its vision devices frames which were captured. Each vision device should be publishing on a separate topic so that frames don't interfere with one another. 
