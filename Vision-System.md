@@ -6,5 +6,5 @@ The pipeline for the vision system is as follows:
 * Get input image -> rectify image -> Transform to front/back view -> detect signs -> lookup location on map -> add absolute measurement to kf
 * Get input image -> rectify image -> calculate visual odom -> add relative motion measurement to kf
 
-
+The following is mostly for detecting obstacles on the road such as another buggy. 
 * Get input image -> rectify image -> find interesting points -> compare location to last seen location -> build a point cloud
