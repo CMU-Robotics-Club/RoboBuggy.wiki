@@ -9,7 +9,7 @@ The pipeline for the vision system is as follows:
 The following is mostly for detecting obstacles on the road such as another buggy. 
 * Get input image -> rectify image -> find interesting points -> compare location to last seen location -> build a point cloud
 
-
+#We use a variant of the bag of words algorithm to classify each part of an image.
 
 # Training descriptors of super pixels
 Training data is recorded by showing a super pixel and asking them to label the super pixel from a list of labels.  Every time that the set of labels is changed or how super pixels are calculated is changed in a major way then all training will have to be redone. 
