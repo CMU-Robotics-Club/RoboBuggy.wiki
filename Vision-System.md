@@ -14,4 +14,5 @@ The following is mostly for detecting obstacles on the road such as another bugg
 # Training descriptors of super pixels
 Training data is recorded by showing a super pixel and asking them to label the super pixel from a list of labels.  Every time that the set of labels is changed or how super pixels are calculated is changed in a major way then all training will have to be redone. 
 
+If the descriptor is changed then the training data will not need to be redone. This is because the data needed to recreate a super  pixels descriptor is in the Jason file. 
 The trained data will be stored as a jason file that can be loaded at runtime
