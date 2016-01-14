@@ -9,3 +9,5 @@ java 8 update 20
 apachie ant 1.6+  can get from http://ant.apache.org/bindownload.cgi
 
 maven
+
+coolterm (serial monitor)
