@@ -5,6 +5,8 @@ The software team meetings every Sunday and Friday Times to be determined
 * winter work gets merged into master
 
 ##Week of 1/24/16
+* Low level merged into master
+* remove old branches 
 * Basic Path Planner
 * KF 
 
