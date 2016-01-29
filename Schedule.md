@@ -1,12 +1,12 @@
 The software team meetings every Sunday and Friday Times to be determined
 
 ##Week of 1/17/16 
-* Low level command and control
-* winter work gets merged into master
+* Low level command and control (DONE)
+* winter work gets merged into master (Done)
 
 ##Week of 1/24/16
-* Low level merged into master
-* remove old branches 
+* Low level merged into master (Mostly Done)
+* remove old branches  
 * Basic Path Planner
 * KF 
 
