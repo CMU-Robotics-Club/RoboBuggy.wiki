@@ -12,6 +12,7 @@ The software team meetings every Sunday and Friday Times to be determined
 
 ##Week of 1/31/16
 * Vision system can record and playback data
+* Can redo a path on the cut 
 
 ###Potential First Rolls of Spring 2/6/16 - 2/7/16
 
