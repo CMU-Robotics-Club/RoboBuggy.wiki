@@ -8,6 +8,7 @@ Several components in the low level system need to communicate in a structured m
 | RBSM_MID_ENC_TICKS_RESET    | 1            | Encoder ticks since reset. |
 | RBSM_MID_ENC_TIMESTAMP      | 2            | Encoder timestamp since reset in milliseconds. |
 | ...                         |              | |
+| RBSM_MID_BRAKE_COMMAND      | 18           | Brake value sent from high-level to the Mega
 | RBSM_MID_MEGA_COMMAND       | 19           | Steering angle and brake state sent to the Mega. Angle is a signed 16 bit int in thousandths of a degree with center at 0 (first two bytes). Brake is a binary 1 or 0 (third byte). Fourth byte unused.|
 | RBSM_MID_MEGA_STEER_ANGLE   | 20           | Steering angle set to/reported from the Mega. Signed int in thousandths of a degree with center at 0. |
 | RBSM_MID_MEGA_BRAKE_STATE   | 21           | Brake state set to/reported from the Mega. 0 = engaged, !0 = disengaged. |
