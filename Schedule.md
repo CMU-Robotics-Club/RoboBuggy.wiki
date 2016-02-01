@@ -5,18 +5,22 @@ The software team meetings every Sunday and Friday Times to be determined
 * winter work gets merged into master (Done)
 
 ##Week of 1/24/16
-* Low level merged into master (Mostly Done)
-* remove old branches  
-* Basic Path Planner
-* KF 
+* Low level merged into master (Done)
+* remove old branches (work in progress)
+* Basic Path Planner (Done) 
+* system clean up (work in progress)
+
 
 ##Week of 1/31/16
 * Vision system can record and playback data
-* Can redo a path on the cut 
+* KF 
+* more advanced path planner
 
 ###Potential First Rolls of Spring 2/6/16 - 2/7/16
 
 ##Week of 2/7/16
+* Can redo a path on the cut 
+
 
 ##Week of 2/14/16
 
