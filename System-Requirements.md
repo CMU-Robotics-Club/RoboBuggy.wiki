@@ -16,6 +16,16 @@ Robobuggy may be referred to as buggy
 * R10 The buggy shall deploy brakes if it ever loses power
 * R11 The buggy shall deploy brakes if it ever loses pneumatic pressure 
 
+
+#Low Level System Requirements
+*R12 The buggy shall have and keep brakes down when brake actuation is not possible.  ie the brakes should go down when power is off and/or the system does not have air pressure
+
+*R13 The buggy shall deploy brakes if in autonomous mode and the low level controller has not had a brake status message within 1 seconds
+
+#R14 The buggy shall deploy brakes if in autonomous mode and the low level controller has not had a steering command within 1 seconds 
+
+#R15 
+
 #Features
 * F1 The buggy should indicate to those around it before it makes a major change in state 
 * F2 The buggy should be able to replay the sensor data it received during any run
