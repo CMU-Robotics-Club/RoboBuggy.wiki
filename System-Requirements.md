@@ -95,6 +95,7 @@ Buggy is not moving
 * Have an easy to use user interface
 
 ### Low Level Computer
+![sequence digram of remote Estop](requierments/LowLevelFlow.png "Low Level Controller State Diagram")
 
 
 ## Mechanical 
