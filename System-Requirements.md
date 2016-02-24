@@ -22,7 +22,7 @@ Robobuggy may be referred to as buggy
 
 *R13 The buggy shall deploy brakes if in autonomous mode and the low level controller has not had a brake status message within 1 seconds
 
-#R14 The buggy shall deploy brakes if in autonomous mode and the low level controller has not had a steering command within 1 seconds 
+*R14 The buggy shall deploy brakes if in autonomous mode and the low level controller has not had a steering command within 1 seconds 
 
 #R15 
 
