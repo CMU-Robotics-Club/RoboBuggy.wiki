@@ -24,7 +24,8 @@ Robobuggy may be referred to as buggy
 
 * R14 The buggy shall deploy brakes if in autonomous mode and the low level controller has not had a steering command within 1 seconds 
 
-#R15 
+* R15 The low level controller shall not turn the wheel beyond a range of +-10 degrees
+
 
 #Features
 * F1 The buggy should indicate to those around it before it makes a major change in state 
