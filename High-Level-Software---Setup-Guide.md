@@ -8,13 +8,6 @@ Pro-tips: Copy the extracted folder into C:\Program Files\Eclipse, in order to m
 
 JDK: Install the JDK, ;atest version of 7. 
 
-## OpenCV 2.4.9
-We use opencv for image capture. 
-
-First you must go through the rite of passage that is making opencv work. 
-
-Install it for your platform from: http://opencv.org/downloads.html
-
 ## RxTx
 We use rxtx for communicating between the arduino and the java program over serial. 
 
