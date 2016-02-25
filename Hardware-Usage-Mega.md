@@ -2,6 +2,17 @@ This document maps the hardware usage on the Arduino Mega which interfaces with 
 
 For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega2560.pdf) and the [Arduino Mega schematic](docs/Schematic-Arduino-Mega.pdf).
 
+## RC Channels
+
+| Channel | Purpose | Notes |
+|---------|---------|-------|
+| 1       | Steering |      |
+| 2       |         |       |
+| 3       | Brake   | Switch |
+| 4       |         |       |
+| 5       | Auton   | Switch |
+| 6       |         |       |
+
 ## Pins
 
 | Pin Number | Pin Name / Alt. Capability  | Arduino    | Direction | Purpose |
