@@ -8,10 +8,10 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 |---------|---------|-------|
 | 1       | Steering |      |
 | 2       |         |       |
-| 3       | Brake   | Switch |
+| 3       |         |       |
 | 4       |         |       |
 | 5       | Auton   | Switch |
-| 6       |         |       |
+| 6       | Brake   | Switch |
 
 ## Pins
 
