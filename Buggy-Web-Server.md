@@ -3,8 +3,8 @@ The buggy web server is a continually running web server which the buggy or othe
 It will allow for us to have a complete record of every action that happens involving the buggy. This service will also provide a space for more computationally costly models and simulations to be run.  
 
 _______________________         ________________________
-|    on Buggy          |        |   on Server           | 
-|                      |        |                       |
+|    on Buggy          |        |   on Server           |  \n
+|                      |        |                       |  \n
 |   Alice              | <----> |   webserver           |
 |    MongoDB(local)    |        |    MongoDB            |
 |                      |        |                       |
