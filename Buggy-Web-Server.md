@@ -26,3 +26,4 @@ Features under development:
 
 
 The current webserver is hosted on aws, we use s3 for file storage and mongodb,
+![sequence digram of uploading and downloading](sequenceDiagrams/logServerConnection.png "sequence digram of uploading and downloading from server")
