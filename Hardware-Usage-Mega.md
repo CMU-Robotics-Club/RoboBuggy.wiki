@@ -106,10 +106,10 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 87         | PK2 ( ADC10/PCINT18 )       | A10        |           |         |
 | 88         | PK1 ( ADC9/PCINT17 )        | A9         | In        | Steering Pot |
 | 89         | PK0 ( ADC8/PCINT16 )        | A8         |           |         |
-| 90         | PF7 ( ADC7 )                | A7         |           |         |
-| 91         | PF6 ( ADC6 )                | A6         |           |         |
-| 92         | PF5 ( ADC5/TMS )            | A5         |           |         |
-| 93         | PF4 ( ADC4/TMK )            | A4         |           |         |
+| 90         | PF7 ( ADC7 )                | A7         |           | TDI (JTAG) |
+| 91         | PF6 ( ADC6 )                | A6         |           | TDO (JTAG) |
+| 92         | PF5 ( ADC5/TMS )            | A5         |           | TMS (JTAG) |
+| 93         | PF4 ( ADC4/TMK )            | A4         |           | TCK (JTAG) |
 | 94         | PF3 ( ADC3 )                | A3         |           |         |
 | 95         | PF2 ( ADC2 )                | A2         |           |         |
 | 96         | PF1 ( ADC1 )                | A1         |           |         |
