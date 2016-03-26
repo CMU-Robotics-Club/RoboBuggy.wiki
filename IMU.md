@@ -5,7 +5,7 @@ This was the first IMU that we used, it runs an arduino sketch given to us by th
 
 This imu was used on the buggy until 3/26/16 when it was determined that in both the manufacturer displayed viewer and with our custom data logging software the magnetometer was too noisy while inside the buggy.   When the calibration routine was run with the imu in the buggy the manufacturer's automated scripts failed to converge. 
 
-## It was determined that the sparkfun imu's are susceptible to too much noise for use in the buggy
+_** It was determined that the sparkfun imu's are susceptible to too much noise for use in the buggy**_
 
 So we decided to move to a different  imu.
 
