@@ -31,7 +31,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 12         | PH0 ( RXD2 )                | D17 (RX2)  | In        | Debug Serial |
 | 13         | PH1 ( TXD2 )                | D16 (TX2)  | Out       | Debug Serial |
 | 14         | PH2 ( XCK2 )                |            |           |         |
-| 15         | PH3 ( OC4A )                | D6 (PWM)   |           |         |
+| 15         | PH3 ( OC4A )                | D6 (PWM)   |           | Steering Center |
 | 16         | PH4 ( OC4B )                | D7 (PWM)   |           |         |
 | 17         | PH5 ( OC4C )                | D8 (PWM)   | Out       | Brake Solenoid |
 | 18         | PH6 ( OC2B )                | D9 (PWM)   |           |         |
@@ -39,9 +39,9 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 20         | PB1 ( SCK/PCINT1 )          | D52 (SCK)  |           |         |
 | 21         | PB2 ( MOSI/PCINT2 )         | D51 (MOSI) |           |         |
 | 22         | PB3 ( MISO/PCINT3 )         | D50 (MISO) |           |         |
-| 23         | PB4 ( OC2A/PCINT4 )         | D10 (PWM)  |           |         |
+| 23         | PB4 ( OC2A/PCINT4 )         | D10 (PWM)  |           | Steering Encoder A |
 | 24         | PB5 ( OC1A/PCINT5 )         | D11 (PWM)  | Out       | Steering Servo |
-| 25         | PB6 ( OC1B/PCINT6 )         | D12 (PWM)  | Out       | Danger Light |
+| 25         | PB6 ( OC1B/PCINT6 )         | D12 (PWM)  | Out       | Steering Encoder B |
 | 26         | PB7 ( OC0A/OC1C/PCINT7 )    | D13 (PWM)  | Out       | Debug IO |
 | 27         | PH7 ( T4 )                  |            |           |         |
 | 28         | PG3 ( TOSC2 )               |            |           |         |
@@ -104,7 +104,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 85         | PK4 ( ADC12/PCINT20 )       | A12        |           |         |
 | 86         | PK3 ( ADC11/PCINT19 )       | A11        |           |         |
 | 87         | PK2 ( ADC10/PCINT18 )       | A10        |           |         |
-| 88         | PK1 ( ADC9/PCINT17 )        | A9         | In        | Steering Pot |
+| 88         | PK1 ( ADC9/PCINT17 )        | A9         |           |         |
 | 89         | PK0 ( ADC8/PCINT16 )        | A8         |           |         |
 | 90         | PF7 ( ADC7 )                | A7         |           | TDI (JTAG) |
 | 91         | PF6 ( ADC6 )                | A6         |           | TDO (JTAG) |
