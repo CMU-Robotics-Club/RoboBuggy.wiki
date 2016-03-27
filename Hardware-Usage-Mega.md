@@ -32,7 +32,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 13         | PH1 ( TXD2 )                | D16 (TX2)  | Out       | Debug Serial |
 | 14         | PH2 ( XCK2 )                |            |           |         |
 | 15         | PH3 ( OC4A )                | D6 (PWM)   |           | Steering Center |
-| 16         | PH4 ( OC4B )                | D7 (PWM)   |           |         |
+| 16         | PH4 ( OC4B )                | D7 (PWM)   |           | Backup (5V, Servo Enable) |
 | 17         | PH5 ( OC4C )                | D8 (PWM)   | Out       | Brake Solenoid |
 | 18         | PH6 ( OC2B )                | D9 (PWM)   |           |         |
 | 19         | PB0 ( SS/PCINT0 )           | D53 (SS)   |           |         |
@@ -62,7 +62,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 43         | PD0 ( SCL/INT0 )            | D21 (SCL)  | In        | Brake RC Pulse |
 | 44         | PD1 ( SDA/INT1 )            | D20 (SDA)  | In        | Auton RC Pulse |
 | 45         | PD2 ( RXDI/INT2 )           | D19 (RX1)  | In        | Wheel Encoder |
-| 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  |           |         |
+| 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  |           | Backup (12V) |
 | 47         | PD4 ( ICP1 )                |            |           |         |
 | 48         | PD5 ( XCK1 )                |            |           |         |
 | 49         | PD6 ( T1 )                  |            |           |         |
