@@ -9,3 +9,5 @@ On board a swing gui
 
 
 Off board a web interface 
+
+the web gui will have active and reactive components 
