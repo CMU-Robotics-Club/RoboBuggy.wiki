@@ -18,10 +18,13 @@ Note that you should do everything in 64-bit. If it doesn't work, talk to @msebe
 ---
 **2016 Guide**
 
-1) Install the Java 8 version of the JDK
-2) Install [IntelliJ IDEA Ultimate Student Edition][https://www.jetbrains.com/shop/eform/students] (or download the community edition)
-3) `git clone https://github.com/CMU-Robotics-Club/RoboBuggy.git`
-4) `cd Robobuggy/real_time/surface_src/java_src`
-5) `./gradlew eclipse`
-6) Follow the steps at [Eclipse -> Intellij Migration][http://stackoverflow.com/documentation/intellij-idea/1734/introduction-to-intellij-idea/8457/migrating-from-eclipse#t=201609182143390995395] to open the project in Intellij IDEA
+1. Install the Java 8 version of the JDK
+2. Install [IntelliJ IDEA Ultimate Student Edition][1] (or download the community edition)
+3. `git clone https://github.com/CMU-Robotics-Club/RoboBuggy.git`
+4. `cd Robobuggy/real_time/surface_src/java_src`
+5. `./gradlew eclipse`
+6. Follow the steps at [Eclipse -> Intellij Migration][2] to open the project in Intellij IDEA
+
+[1]:https://www.jetbrains.com/shop/eform/students
+[2]:http://stackoverflow.com/documentation/intellij-idea/1734/introduction-to-intellij-idea/8457/migrating-from-eclipse#t=201609182143390995395
 
