@@ -1,4 +1,4 @@
-Hello and welcome to robobuggy! We are super glad to have you join our team this page is meant to be a jumping off point about how to get up to speed on the project!  
+Hello and welcome to robobuggy! We are super glad to have you join our team. This page is meant to be a jumping off point about how to get up to speed on the project!  
 
 # Getting Connected 
   * Become a member of the robotics club https://roboticsclub.org/ 
@@ -6,7 +6,6 @@ Hello and welcome to robobuggy! We are super glad to have you join our team this
   * Subscribe to https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy
   * If you are interested in software subscribe to  https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy-software
   * If you are interested in Mechanical subscribe to  https://lists.andrew.cmu.edu/mailman/listinfo/rc-robobuggy-mechanical
-  * Get someone to add you to the group me 
   * make an account on git hub and subscribe to this repository  
   * Get someone to add you to the teams google drive
  
