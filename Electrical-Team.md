@@ -1,7 +1,7 @@
-Current Members:
-Leader: Sean Sensei
-Future Leader: Alex Devienne
-Other Members:
+*Current Members:
+*Leader: Sean Sensei
+*Future Leader: Alex Devienne
+*Other Members:
 Abha Agrawal
 Dtom
 Lucus Moiseyev
