@@ -1,5 +1,5 @@
 <h2> Current Members: </h2>
-<h5>Leader: Sean-san Senpai sensei </h5>
+<h5>Leader: Sean-san Senpai Sensei </h5>
 <h5>Future Leader: Alex Devienne </h5>
 <h4>Other Members:</h4>
 <h6>Abha Agrawal</h6>
