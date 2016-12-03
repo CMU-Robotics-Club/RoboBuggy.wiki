@@ -1,4 +1,4 @@
-Current Members: </br>
+<h6> Current Members: </h6>
 Leader: Sean Sensei </br>
 ### Future Leader: Alex Devienne
 ### Other Members:
