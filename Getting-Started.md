@@ -101,7 +101,7 @@ DO NOT PUSH DIRECTLY TO MASTER!!!!!!
 Note that you are now responsible for those code changes. If something goes wrong with your section of code you may get a call at 5:00am to help debug it.  
 
 
-Do not do a force push before talking to one of the subteam leaders (Trevor Decker, Ian Hartwig) 
+Do not do a force push before talking to one of the subteam leaders 
 
 # System Overview
     The sensors which we currently have: 
