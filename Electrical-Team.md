@@ -1,5 +1,5 @@
-### Current Members:
-### Leader: Sean Sensei
+Current Members: </br>
+Leader: Sean Sensei </br>
 ### Future Leader: Alex Devienne
 ### Other Members:
 ### Abha Agrawal
