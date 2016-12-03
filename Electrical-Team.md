@@ -9,3 +9,4 @@
 </br>
 <h4>Past Members:</h4>
 <h6>Ian Hartwig</h6>
+<h6>Zack Dawson</h6>
