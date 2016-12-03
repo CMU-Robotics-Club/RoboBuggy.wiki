@@ -31,6 +31,7 @@ apachie ant 1.6+  can get from http://ant.apache.org/bindownload.cgi
 maven  
 
 coolterm (serial monitor)
+  
 
 ### Getting started with GIT
 
@@ -43,6 +44,7 @@ coolterm (serial monitor)
 
 [1]:https://www.jetbrains.com/shop/eform/students
 [2]:http://stackoverflow.com/documentation/intellij-idea/1734/introduction-to-intellij-idea/8457/migrating-from-eclipse#t=201609182143390995395
+  
 
 ### RXTX Library Installation
 
@@ -67,10 +69,11 @@ which will make sure that rxtx is able to read the serial port. Otherwise you'll
 
 Also, here's a link to the FAQ:
 http://rxtx.qbang.org/wiki/index.php/FAQ
+  
 
 ### What programing languages do you use 
 For core system, you will use Java. You may try to convince us why you shouldn't use java. For offline tools, you can use pretty much what ever you want.  We mostly use Java and C, with a little C++, python, bash scripts and Matlab 
-
+  
 
 ### How to make code changes
 Pull from master (or another branch which you want to work off of, try to base everything off of master)
