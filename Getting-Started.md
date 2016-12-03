@@ -16,7 +16,7 @@ SolidWorks 2016
 Roboclub shop tools
 ## Electrical 
 ## Software 
-We currently use the following software:  
+### **Software we currently use **
 
 Windows 8 x64 bit  
 
@@ -33,7 +33,7 @@ maven
 coolterm (serial monitor)
   
 
-### Getting started with GIT
+### **Getting started with GIT**
 
 1. Install the Java 8 version of the JDK
 2. Install [IntelliJ IDEA Ultimate Student Edition][1] (or download the community edition)
@@ -46,7 +46,7 @@ coolterm (serial monitor)
 [2]:http://stackoverflow.com/documentation/intellij-idea/1734/introduction-to-intellij-idea/8457/migrating-from-eclipse#t=201609182143390995395
   
 
-### RXTX Library Installation
+### **RXTX Library Installation**
 
 Linux
 
@@ -71,11 +71,11 @@ Also, here's a link to the FAQ:
 http://rxtx.qbang.org/wiki/index.php/FAQ
   
 
-### What programing languages do you use 
+### **What programing languages do you use** 
 For core system, you will use Java. You may try to convince us why you shouldn't use java. For offline tools, you can use pretty much what ever you want.  We mostly use Java and C, with a little C++, python, bash scripts and Matlab 
   
 
-### How to make code changes
+### **How to make code changes**
 Pull from master (or another branch which you want to work off of, try to base everything off of master)
 
 Create a new local git branch: git checkout -b "new-branch-name"
