@@ -16,7 +16,7 @@ SolidWorks 2016
 Roboclub shop tools
 ## Electrical 
 ## Software 
-### **Software we currently use **
+### **Software we currently use**
 
 Windows 8 x64 bit  
 
