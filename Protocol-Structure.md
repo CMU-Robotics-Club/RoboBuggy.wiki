@@ -1,1 +1,0 @@
-The structure of the protocol communication will be as follows. The packets will be sent at a timed interval.
