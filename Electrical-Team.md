@@ -6,7 +6,6 @@
 <h6>Dtom</h6>
 <h6>Lucus Moiseyev</h6>
 <h6>Joseph Wang</h6>
-<h6>Vivek Sridhar</h6>
 </br>
 <h4>Past Members:</h4>
-
+<h6>Ian Hartwig</h6>
