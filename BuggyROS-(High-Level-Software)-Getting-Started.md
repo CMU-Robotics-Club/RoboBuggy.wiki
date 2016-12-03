@@ -1,20 +1,9 @@
 So you want to code an autonomous buggy....
 =============================================
 
-This page presents three topics; **WHAT** BuggyROS is, a bit of **WHY** BuggyROS is how it is, and **HOW** to use this knowledge to write something useful. 
+This page presents three topics; **What** BuggyROS is, a bit of **Why** BuggyROS is how it is, and **How** to use this knowledge to write something useful. 
 
-**WHY** BuggyROS is
---------------------
 
-To write an Autonomous robot, you need to write multiple genres of software. 
-
-One is robotics software. Robotics software is theoretical and algorithmic in nature, but rather than being interested in the fastest ways to sort a list or the cost of rebalancing a tree in the worst case, it is interested in transforming measurements in coordinate frames, or using measurements of multiple sensors to yield a composite measurement better than any one.  
-
-Another is systems software. Systems software is written as a platform to be used by other programmers, in our case, the ones who write robotics software. System software deals with the harsh realities of computing; that data has to be operated on by different pieces of Robotics code, that operations can fail, and that we live in a world where every device has 2 or more cores. BuggyROS is systems code. 
-
-The last is embedded software. Embedded software interfaces with sensors and actuators that sense and act on the physical world. Embedded also reads and acts on messages from higher level software or other embedded components. These messages are received through physical mediums, like I2C or Serial (which RoboBuggy uses). 
-
-It is possible to write all of these sorts of softwares at the same time, but it is not efficient for the programmer. By writing each layer individually, with a clear interface or abstraction between each, we make programmers more efficient by limiting what they have to worry about at any point in time. 
 
 **What** BuggyROS is
 --------------------
@@ -43,6 +32,19 @@ Before you continue, make sure that the following sentences completely make sens
 * Multiple subscribers can listen to one channel, and multiple publishers can publish to a channel.
 * Source nodes have only publishers and no subscribers; an example of a source node is the GPS node. It receives a string message from the serial port, decodes the format into a GpsMessage, and publishes that to the "Sensors.GPS" channel.
 * Sink nodes have only subscribers and no publishers; an example of a sink node is the Steering node. It receives a message with the steering angle, and outputs bytes over serial to low-level software corresponding to this command. 
+
+**Why** BuggyROS is how it is
+--------------------
+
+To write an Autonomous robot, you need to write multiple genres of software. 
+
+One is robotics software. Robotics software is theoretical and algorithmic in nature, but rather than being interested in the fastest ways to sort a list or the cost of rebalancing a tree in the worst case, it is interested in transforming measurements in coordinate frames, or using measurements of multiple sensors to yield a composite measurement better than any one.  
+
+Another is systems software. Systems software is written as a platform to be used by other programmers, in our case, the ones who write robotics software. System software deals with the harsh realities of computing; that data has to be operated on by different pieces of Robotics code, that operations can fail, and that we live in a world where every device has 2 or more cores. BuggyROS is systems code. 
+
+The last is embedded software. Embedded software interfaces with sensors and actuators that sense and act on the physical world. Embedded also reads and acts on messages from higher level software or other embedded components. These messages are received through physical mediums, like I2C or Serial (which RoboBuggy uses). 
+
+It is possible to write all of these sorts of softwares at the same time, but it is not efficient for the programmer. By writing each layer individually, with a clear interface or abstraction between each, we make programmers more efficient by limiting what they have to worry about at any point in time. 
 
 **How** to write your own Node
 ------------------------------
