@@ -11,10 +11,11 @@ Hello and welcome to robobuggy! We are super glad to have you join our team. Thi
  
 # Tools we use
 ## Mechanical
-SolidWorks
+SolidWorks 2016
 Roboclub shop tools
 ## Electrical 
 ## Software 
+We currently use the following software:  
 
 Windows 8 x64 bit  
 
