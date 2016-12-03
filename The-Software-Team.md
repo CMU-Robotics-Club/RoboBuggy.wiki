@@ -1,8 +1,8 @@
 # Current Members
-* 
-* 
-
-* Sean Buckley
+* Darshan Patel
+* Ajay Kumar
+* Abhinav Girish
+* Shubhangi Bhotika
 * Vivaan Bahl
 * Vasu Agrawal
 
