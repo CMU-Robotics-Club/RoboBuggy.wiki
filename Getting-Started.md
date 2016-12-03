@@ -18,29 +18,15 @@ Roboclub shop tools
 
 ### Getting started with GIT
 
-Git is version control software that allows for users to track changes that they or others make.  It also allows for multiple people to contribute to software development at the same time. 
+1. Install the Java 8 version of the JDK
+2. Install [IntelliJ IDEA Ultimate Student Edition][1] (or download the community edition)
+3. `git clone https://github.com/CMU-Robotics-Club/RoboBuggy.git`
+4. `cd Robobuggy/real_time/surface_src/java_src`
+5. `./gradlew eclipse`
+6. Follow the steps at [Eclipse -> Intellij Migration][2] to open the project in Intellij IDEA
 
-to get a copy of the repo you need to clone it do this by opening a terminal window and navigating to where you want to store the robobuggy software then type 'git clone https://github.com/CMU-Robotics-Club/RoboBuggy.git'
-
-You make changes to a file, you stage the file for a commit by typing `git add <the file name>'. You can do this for several files. Once you are at a reasonable point to save your work you can commit your changes by typing 'git commit'  Enter a description of what was in the commit in the text prompt that appears.  Then you can get other peoples changes by typing 'git pull'.  You can share your changes by typing 'git push'
-   
-You should learn at a high level how git works by playing and completing: 
-http://pcottle.github.io/learnGitBranching/   It can be frustrating at times, but it is worth it to complete. You can use undo to undo something in the tutorial (this is not a real bash command)  
-
-If you ever have a question about git try using google, http://git-scm.com/ or ask one of the more senior members. When in doubt do not use -f before asking someone It can really mess things up.  
-### Getting started with eclipse
-1. Download the latest version of Eclipse from [here](https://www.eclipse.org/downloads/)
-2. Download the appropriate Java 8 JDK for your system from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). In theory everything will work from Linux as well, but you're likely better off just using Windows.
-3. Clone the Robobuggy repo into a directory of your choosing
-4. Open Eclipse, and hit Import -> Gradle Project
-5. For Project Root Directory, choose robobuggy\real_time\surface_src\java_src
-7. Start coding!
-
-### What is Travis CI 
-    TODO
-
-### What is a MakeFile
-    TODO
+[1]:https://www.jetbrains.com/shop/eform/students
+[2]:http://stackoverflow.com/documentation/intellij-idea/1734/introduction-to-intellij-idea/8457/migrating-from-eclipse#t=201609182143390995395
 
 ### What programing languages do you use 
 For core system, you will use Java. You may try to convince us why you shouldn't use java. For offline tools, you can use pretty much what ever you want.  We mostly use Java and C, with a little C++, python, bash scripts and Matlab 
