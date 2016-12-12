@@ -15,6 +15,7 @@ SolidWorks 2016
 
 Roboclub shop tools
 ## Electrical 
+TODO: Low-level software installation guide
 ## Software 
 ### **Software we currently use**
 
