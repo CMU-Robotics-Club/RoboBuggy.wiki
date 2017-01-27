@@ -1,7 +1,7 @@
 <h2> Current Members: </h2>
 <h5>Leader: Alex Devienne </h5>
 <h4>Other Members:</h4>
-<h6>Former leader: Sean-san Senpai Sensei </h6>
+<h6>Sean-san Senpai Sensei(Former leader)</h6>
 <h6>Abha Agrawal</h6>
 <h6>Dtom</h6>
 <h6>Lucus Moiseyev</h6>
