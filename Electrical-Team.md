@@ -4,7 +4,7 @@
 <h6>Sean-san Senpai Sensei(Former leader)</h6>
 <h6>Abha Agrawal</h6>
 <h6>Dtom</h6>
-<h6>Lucus Moiseyev</h6>
+<h6>Lucas Moiseyev</h6>
 <h6>Joseph Wang</h6>
 <h6>Spencer Early</h6>
 </br>
