@@ -21,9 +21,9 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 2          | PE0 ( RXD0/PCINT8 )         | D0 (RX0)   | In        | RBSM    |
 | 3          | PE1 ( TXD0 )                | D1 (TX0)   | Out       | RBSM    |
 | 4          | PE2 ( XCK0/AIN0 )           |            |           |         |
-| 5          | PE3 ( OC3A/AIN1 )           | D5 (PWM)   | Out       | Brake Indicator Light |
+| 5          | PE3 ( OC3A/AIN1 )           | D5 (PWM)   | Out       | Brake Indicator Light (LED Green)|
 | 6          | PE4 ( OC3B/INT4 )           | D2 (PWM)   | In        | Steering RC Pulse |
-| 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   |           |         |
+| 7          | PE5 ( OC3C/INT5 )           | D3 (PWM)   |           | LED Blue        |
 | 8          | PE6 ( T3/INT6 )             |            |           |         |
 | 9          | PE7 ( CLKO/ICP3/INT7 )      |            |           |         |
 | 10         | VCC                         | VCC        | N/A       | Power   |
@@ -34,7 +34,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 15         | PH3 ( OC4A )                | D6 (PWM)   |           | Steering Center |
 | 16         | PH4 ( OC4B )                | D7 (PWM)   |           | Backup (5V, Servo Enable) |
 | 17         | PH5 ( OC4C )                | D8 (PWM)   | Out       | Brake Solenoid |
-| 18         | PH6 ( OC2B )                | D9 (PWM)   |           |         |
+| 18         | PH6 ( OC2B )                | D9 (PWM)   |           | LED RED        |
 | 19         | PB0 ( SS/PCINT0 )           | D53 (SS)   |           |         |
 | 20         | PB1 ( SCK/PCINT1 )          | D52 (SCK)  |           |         |
 | 21         | PB2 ( MOSI/PCINT2 )         | D51 (MOSI) |           |         |
@@ -113,7 +113,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 94         | PF3 ( ADC3 )                | A3         |           |         |
 | 95         | PF2 ( ADC2 )                | A2         |           |         |
 | 96         | PF1 ( ADC1 )                | A1         |           |         |
-| 97         | PF0 ( ADC0 )                | A0         | In        | Battery Voltage |
+| 97         | PF0 ( ADC0 )                | A0         | In        | Battery Voltage ADC|
 | 98         | AREF                        | AREF       |           |         |
 | 99         | GND                         | GND        | N/A       | Power   |
 | 100        | AVCC                        | VCC        | N/A       | Power   |
