@@ -42,7 +42,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 23         | PB4 ( OC2A/PCINT4 )         | D10 (PWM)  |           | Steering Encoder A |
 | 24         | PB5 ( OC1A/PCINT5 )         | D11 (PWM)  | Out       | Steering Servo |
 | 25         | PB6 ( OC1B/PCINT6 )         | D12 (PWM)  | Out       | Steering Encoder B |
-| 26         | PB7 ( OC0A/OC1C/PCINT7 )    | D13 (PWM)  | Out       | Debug IO |
+| 26         | PB7 ( OC0A/OC1C/PCINT7 )    | D13 (PWM)  |           |         |
 | 27         | PH7 ( T4 )                  |            |           |         |
 | 28         | PG3 ( TOSC2 )               |            |           |         |
 | 29         | PG4 ( TOSC1 )               |            |           |         |
@@ -62,7 +62,7 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 43         | PD0 ( SCL/INT0 )            | D21 (SCL)  | In        | Brake RC Pulse |
 | 44         | PD1 ( SDA/INT1 )            | D20 (SDA)  | In        | Auton RC Pulse |
 | 45         | PD2 ( RXDI/INT2 )           | D19 (RX1)  | In        | Wheel Encoder |
-| 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  |           | Backup (12V) |
+| 46         | PD3 ( TXD1/INT3 )           | D18 (TX1)  |           |         |
 | 47         | PD4 ( ICP1 )                |            |           |         |
 | 48         | PD5 ( XCK1 )                |            |           |         |
 | 49         | PD6 ( T1 )                  |            |           |         |
@@ -106,10 +106,10 @@ For more hardware details, see the [ATmega 2560 Datasheet](docs/Datasheet-ATmega
 | 87         | PK2 ( ADC10/PCINT18 )       | A10        |           |         |
 | 88         | PK1 ( ADC9/PCINT17 )        | A9         |           |         |
 | 89         | PK0 ( ADC8/PCINT16 )        | A8         |           |         |
-| 90         | PF7 ( ADC7 )                | A7         |           | TDI (JTAG) |
-| 91         | PF6 ( ADC6 )                | A6         |           | TDO (JTAG) |
-| 92         | PF5 ( ADC5/TMS )            | A5         |           | TMS (JTAG) |
-| 93         | PF4 ( ADC4/TMK )            | A4         |           | TCK (JTAG) |
+| 90         | PF7 ( ADC7 )                | A7         |           |         |
+| 91         | PF6 ( ADC6 )                | A6         |           |         |
+| 92         | PF5 ( ADC5/TMS )            | A5         |           |         |
+| 93         | PF4 ( ADC4/TMK )            | A4         |           |         |
 | 94         | PF3 ( ADC3 )                | A3         |           |         |
 | 95         | PF2 ( ADC2 )                | A2         |           |         |
 | 96         | PF1 ( ADC1 )                | A1         |           |         |
