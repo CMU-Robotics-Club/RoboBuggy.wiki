@@ -16,13 +16,13 @@ One important task in preparing the buggy for rolls is making sure that the late
 2. In the lower-left panel, click **"Build [Your Project Name] [Debug]"**
 
 # Loading Code onto an LPC11C24 Board In-System (NAND Production)
-1. Go to <Project_Name> -> Properties -> C/C++ Build -> Settings ->Build steps-> Post-build steps, and click "Edit" under "Command".  Add the following line BEFORE the "#" character:
+1. Go to <Project_Name> -> Properties -> C/C++ Build -> Settings ->Build steps-> Post-build steps, and click "Edit" under "Command".  Add the following line BEFORE the "#" character:
 **arm-none-eabi-objcopy -O ihex "${BuildArtifactFileName}" " ${BuildArtifactFileBaseName}.hex"**
 After this is done, the Post-build steps command should look like the following:
-`arm-none-eabi-size "${BuildArtifactFileName}"
-arm-none-eabi-objcopy -O ihex "${BuildArtifactFileName}" " ${BuildArtifactFileBaseName}.hex"
-\# arm-none-eabi-objcopy -O binary "${BuildArtifactFileName}" "${BuildArtifactFileBaseName}.bin"
-checksum -p ${TargetChip} -d "${BuildArtifactFileBaseName}.bin"`
+**arm-none-eabi-size "${BuildArtifactFileName}"**
+**arm-none-eabi-objcopy -O ihex "${BuildArtifactFileName}" " ${BuildArtifactFileBaseName}.hex"**
+**\# arm-none-eabi-objcopy -O binary "${BuildArtifactFileName}" "${BuildArtifactFileBaseName}.bin"**
+**checksum -p ${TargetChip} -d "${BuildArtifactFileBaseName}.bin"**
 This outputs a hex file, which we need to feed into flashmagic tool.
 
 2. Follow the Adafruit flash magic tutorial (related but not the same exact setup)
