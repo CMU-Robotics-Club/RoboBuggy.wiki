@@ -21,7 +21,7 @@ One important task in preparing the buggy for rolls is making sure that the late
 After this is done, the Post-build steps command should look like the following:
 `arm-none-eabi-size "${BuildArtifactFileName}"
 arm-none-eabi-objcopy -O ihex "${BuildArtifactFileName}" " ${BuildArtifactFileBaseName}.hex"
-# arm-none-eabi-objcopy -O binary "${BuildArtifactFileName}" "${BuildArtifactFileBaseName}.bin"
+\# arm-none-eabi-objcopy -O binary "${BuildArtifactFileName}" "${BuildArtifactFileBaseName}.bin"
 checksum -p ${TargetChip} -d "${BuildArtifactFileBaseName}.bin"`
 This outputs a hex file, which we need to feed into flashmagic tool.
 2. Follow the Adafruit flash magic tutorial (related but not the same exact setup)
