@@ -27,7 +27,8 @@ This outputs a hex file, which we need to feed into flashmagic tool.
 2. Follow the Adafruit flash magic tutorial (related but not the same exact setup)
 https://learn.adafruit.com/getting-started-with-the-lpc810/programming-the-lpc810-with-flash-magic
 3. When you are ready to program the device:
-    a) Hold the RESET button. Do not let go of it.
+    
+a) Hold the RESET button. Do not let go of it.
     b) Hold the ISP button. Do not let go of it.
     c) Release the RESET button.
     d) Start the Flash Magic flash operation.
