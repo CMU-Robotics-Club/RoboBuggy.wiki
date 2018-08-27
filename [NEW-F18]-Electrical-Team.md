@@ -9,3 +9,4 @@ We currently operate two buggies, NAND and Transistor. Transistor is controlled 
 
 # Information on how to work on buggy:
 [Tutorial on Flashing Code to buggies](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/%5BNEW-F18%5D-Uploading-Code)
+[Tutorial for making PCB(Printed Circuit Board)](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/%5BNEW-F18%5D-Electrical-How-to-make-PCB(Printed-Circuit-Boards)
