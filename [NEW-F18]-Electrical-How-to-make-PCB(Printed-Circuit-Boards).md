@@ -18,3 +18,4 @@ use mouse to make everything easier
 3. click create new board 
 4. click the add parts to add parts to the schematic and use the net tool for the wiring. Also label the parts so that they are easier to identify for the PCB layout.
 5. Go to PCB layout and the components will have lines connecting where the wires need to connect. Rearrange the components to minimize size of PCB and lines crossing. Then add the wire to connect the components. If lines cross, then use a via to go from one side of the PCB to the other and bridge underneath the wire that is blocking another. 
+6. Tell leader when PCB is done so that it can be sent for manufacturing. 
