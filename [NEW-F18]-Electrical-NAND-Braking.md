@@ -12,7 +12,11 @@ The pressure sensor outputs an analog voltage based upon the amount of pressure 
 
 ### Parts needed for the Brakes
 solenoid: https://www.mcmaster.com/#62095K81
+
 Transistor: 
+
 Resistor: 
+
 Potentiometer: https://www.mouser.com/ProductDetail/Honeywell/380C310K?qs=sGAEpiMZZMtC25l1F4XBU1ssG7966jziRU%2f4f4Y3%252ba4%3d
+
 pressure sensor: https://www.mouser.com/ProductDetail/Honeywell/PX3AN2BS250PAAAX?qs=sGAEpiMZZMvhQj7WZhFIAOhvWFKacVxN6S%2fFnn%252bKpU5ADFDlUoMhLA%3d%3d
