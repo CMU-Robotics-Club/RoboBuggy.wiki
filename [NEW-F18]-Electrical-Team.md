@@ -5,7 +5,8 @@ We currently operate two buggies, NAND and Transistor. Transistor is controlled 
 
 
 # Information about buggy subsystems:
-
+[NAND Electrical System](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/%5BNEW-F18%5D-Electrical-NAND-Overview)
+[Transistor Electrical System](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/%5BNEW-F18%5D-Electrical-Overview-of-Transistor)
 
 # Information on how to work on buggy:
 [Tutorial on Flashing Code to buggies](https://github.com/CMU-Robotics-Club/RoboBuggy/wiki/%5BNEW-F18%5D-Uploading-Code)
